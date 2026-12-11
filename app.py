@@ -40,8 +40,8 @@ st.write("Ano: 3º ano do Ensino Médio")
 
 st.subheader("Disciplinas de que mais gosto")
 
-st.write("- Programação")
-st.write("- Redes de Computadores")
+st.write("- História")
+st.write("- Português e Literatura")
 st.write("- Segurança da Informação")
 
 st.header("✨ Minhas habilidades")
