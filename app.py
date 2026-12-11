@@ -3,13 +3,11 @@ import streamlit as st
 
 st.set_page_config(page_title="Meu Portfólio", page_icon="🌷")
 
-# Página inicial
 st.title("🌷 Meu Portfólio")
 st.subheader("Bem-vindo(a) ao meu cantinho!")
 
 st.write("Aqui você vai conhecer um pouco sobre mim, meus gostos e meus planos.")
 
-# Sobre mim
 st.header("Sobre mim")
 
 st.write("""
@@ -26,9 +24,8 @@ Também gosto de ouvir música e assistir séries nas horas vagas.
 Ainda estou descobrindo o que quero fazer no futuro e quais caminhos quero seguir.
 """)
 
-st.image("imagens/tecnologia.svg", width=350)
+st.image("tecnologia.svg", width=350)
 
-# Minha formação
 st.header("🎓 Minha formação")
 
 st.write("Curso: Técnico em Informática")
@@ -41,7 +38,6 @@ st.write("- Programação")
 st.write("- Redes de Computadores")
 st.write("- Segurança da Informação")
 
-# Minhas habilidades
 st.header("✨ Minhas habilidades")
 
 st.write("- Boa comunicação")
@@ -50,7 +46,6 @@ st.write("- Facilidade para conversar com as pessoas")
 st.write("- Espontaneidade")
 st.write("- Facilidade para experimentar coisas novas")
 
-# Meus hobbies
 st.header("💗 Meus hobbies")
 
 st.write("- Ouvir música")
@@ -59,7 +54,6 @@ st.write("- Viajar")
 st.write("- Experimentar coisas novas")
 st.write("- Andar de moto")
 
-# Séries favoritas
 st.header("📺 Minhas séries favoritas")
 
 st.write("Aqui estão algumas das séries de que gosto:")
@@ -68,7 +62,6 @@ st.write("- Adicione sua série favorita")
 st.write("- Adicione outra série favorita")
 st.write("- Adicione mais uma série")
 
-# Músicas favoritas
 st.header("🎵 Músicas que gosto")
 
 st.write("Algumas músicas que gosto de ouvir:")
@@ -77,7 +70,6 @@ st.write("- Adicione sua música favorita")
 st.write("- Adicione outra música favorita")
 st.write("- Adicione mais uma música")
 
-# Meus planos para o futuro
 st.header("🌎 Meus planos para o futuro")
 
 st.write("""
@@ -92,7 +84,6 @@ mas pretendo conhecer novas possibilidades e aproveitar
 as oportunidades que aparecerem.
 """)
 
-# Formulário do visitante
 st.header("💌 Conheça o visitante")
 
 nome = st.text_input("Qual é o seu nome?")
@@ -129,7 +120,6 @@ if st.button("Exibir informações"):
     else:
         st.write("Você é menor de idade.")
 
-# Calculadora
 st.header("🧮 Calculadora")
 
 numero1 = st.number_input("Digite o primeiro número")
