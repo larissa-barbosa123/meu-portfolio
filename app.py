@@ -35,8 +35,8 @@ with coluna2:
 st.header("🎓 Minha formação")
 
 st.write("Curso: Técnico em Informática")
-st.write("Instituição: Nome da sua escola")
-st.write("Ano: 3º ano do Ensino Médio")
+st.write("Instituição: Instituto Federal de Mato Grosso do Sul - Campus Ponta Porã")
+st.write("Ano: 3º ano do Ensino Médio - 6 semestre")
 
 st.subheader("Disciplinas de que mais gosto")
 
@@ -64,17 +64,17 @@ st.header("📺 Minhas séries favoritas")
 
 st.write("Aqui estão algumas das séries de que gosto:")
 
-st.write("- Adicione sua série favorita")
-st.write("- Adicione outra série favorita")
-st.write("- Adicione mais uma série")
+st.write("- Outer Banks")
+st.write("- Stranger Things")
+st.write("- The Umbrella Academy")
 
 st.header("🎵 Músicas que gosto")
 
 st.write("Algumas músicas que gosto de ouvir:")
 
-st.write("- Adicione sua música favorita")
-st.write("- Adicione outra música favorita")
-st.write("- Adicione mais uma música")
+st.write("- Sujeito de Sorte -  Belchior ")
+st.write("- Me adora - Pitty")
+st.write("- Sinais de Fogo - Preta Gil")
 
 st.header("🌎 Meus planos para o futuro")
 
