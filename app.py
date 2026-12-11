@@ -56,7 +56,6 @@ st.header("💗 Meus hobbies")
 
 st.write("- Ouvir música")
 st.write("- Assistir séries")
-st.write("- Viajar")
 st.write("- Experimentar coisas novas")
 st.write("- Andar de moto")
 
