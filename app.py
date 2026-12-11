@@ -24,7 +24,13 @@ Também gosto de ouvir música e assistir séries nas horas vagas.
 Ainda estou descobrindo o que quero fazer no futuro e quais caminhos quero seguir.
 """)
 
-st.image("tecnologia.svg", width=350)
+coluna1, coluna2 = st.columns(2)
+
+with coluna1:
+    st.image("kuromi.jpg", width=300)
+
+with coluna2:
+    st.image("hello.jpg", width=300)
 
 st.header("🎓 Minha formação")
 
